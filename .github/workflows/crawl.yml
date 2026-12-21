@@ -1,6 +1,14 @@
 name: 문경 공개게시판 수집
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'crawler.py'
+      - 'sources.json'
+      - 'requirements.txt'
+      - 'tests/**'
+      - '.github/workflows/crawl.yml'
   schedule:
     - cron: '10 0,6,12 * * *'
 permissions:
