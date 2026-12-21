@@ -1,0 +1,50 @@
+[
+  {
+    "id": "city-free",
+    "name": "문경시청 자유게시판",
+    "url": "https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304010000&ptIdx=23",
+    "kind": "gbmg",
+    "board_id": 23,
+    "menu_id": "0304010000",
+    "pages": 3,
+    "policy": "general"
+  },
+  {
+    "id": "city-promo",
+    "name": "문경시청 시민홍보게시판",
+    "url": "https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304020000&ptIdx=24",
+    "kind": "gbmg",
+    "board_id": 24,
+    "menu_id": "0304020000",
+    "pages": 3,
+    "policy": "promotion_allowed"
+  },
+  {
+    "id": "city-praise",
+    "name": "문경시청 칭찬합시다",
+    "url": "https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304030000&ptIdx=25",
+    "kind": "gbmg",
+    "board_id": 25,
+    "menu_id": "0304030000",
+    "pages": 2,
+    "policy": "general"
+  },
+  {
+    "id": "city-learning",
+    "name": "문경시 평생학습관 자유게시판",
+    "url": "https://www.gbmg.go.kr/edu/bbs/list.do?mId=0404000000&ptIdx=216",
+    "kind": "gbmg",
+    "board_id": 216,
+    "menu_id": "0404000000",
+    "pages": 1,
+    "policy": "general"
+  },
+  {
+    "id": "tourism-free",
+    "name": "문경관광공사 자유게시판",
+    "url": "https://www.mgtpcr.or.kr/web/board.do?menuIdx=341",
+    "kind": "tourism",
+    "pages": 2,
+    "policy": "general"
+  }
+]
