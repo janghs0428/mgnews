@@ -1,7 +1,73 @@
 {
-  "updatedAt": null,
+  "updatedAt": "2026-12-21T05:48:07.489150+00:00",
   "posts": [],
-  "sources": [],
-  "errors": [],
-  "counts": {}
+  "sources": [
+    {
+      "id": "city-free",
+      "name": "문경시청 자유게시판",
+      "url": "https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304010000&ptIdx=23",
+      "count": 0,
+      "status": "오류"
+    },
+    {
+      "id": "city-promo",
+      "name": "문경시청 시민홍보게시판",
+      "url": "https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304020000&ptIdx=24",
+      "count": 0,
+      "status": "오류"
+    },
+    {
+      "id": "city-praise",
+      "name": "문경시청 칭찬합시다",
+      "url": "https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304030000&ptIdx=25",
+      "count": 0,
+      "status": "오류"
+    },
+    {
+      "id": "city-learning",
+      "name": "문경시 평생학습관 자유게시판",
+      "url": "https://www.gbmg.go.kr/edu/bbs/list.do?mId=0404000000&ptIdx=216",
+      "count": 0,
+      "status": "오류"
+    },
+    {
+      "id": "tourism-free",
+      "name": "문경관광공사 자유게시판",
+      "url": "https://www.mgtpcr.or.kr/web/board.do?menuIdx=341",
+      "count": 0,
+      "status": "오류"
+    }
+  ],
+  "errors": [
+    {
+      "source": "문경시청 자유게시판",
+      "page": 1,
+      "message": "robots.txt 제한 또는 확인 불가"
+    },
+    {
+      "source": "문경시청 시민홍보게시판",
+      "page": 1,
+      "message": "robots.txt 제한 또는 확인 불가"
+    },
+    {
+      "source": "문경시청 칭찬합시다",
+      "page": 1,
+      "message": "robots.txt 제한 또는 확인 불가"
+    },
+    {
+      "source": "문경시 평생학습관 자유게시판",
+      "page": 1,
+      "message": "robots.txt 제한 또는 확인 불가"
+    },
+    {
+      "source": "문경관광공사 자유게시판",
+      "page": 1,
+      "message": "목록 링크를 파싱하지 못함: 게시판 HTML 확인 필요"
+    }
+  ],
+  "counts": {
+    "높음": 0,
+    "주의": 0,
+    "일반": 0
+  }
 }
